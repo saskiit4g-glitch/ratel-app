@@ -269,7 +269,7 @@ class _HomeScreenState extends State<HomeScreen> {
         unselectedItemColor: isDark ? Colors.white60 : Colors.black54,
         selectedFontSize: 15,
         unselectedFontSize: 14,
-        items: const [
+        items: [
           BottomNavigationBarItem(icon: const Icon(Icons.chat, size: 28), label: isEn ? 'Chats' : 'الدردشات'),
           BottomNavigationBarItem(icon: const Icon(Icons.amp_stories, size: 28), label: isEn ? 'Updates' : 'التحديثات'),
           BottomNavigationBarItem(icon: const Icon(Icons.groups, size: 28), label: isEn ? 'Communities' : 'المجتمعات'),
